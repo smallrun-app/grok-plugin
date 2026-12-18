@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "smallrun": {
+      "url": "https://api.smallrun.app/mcp",
+      "auth": {
+        "CLIENT_ID": "https://auth.smallrun.app/clients/grok-build.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "smallrun",
+  "description": "Deploy the web apps you build in Grok Build to SmallRun and manage them: logs, rollbacks, backups, who can open them.",
+  "version": "0.1.0",
+  "author": {
+    "name": "SmallRun"
+  },
+  "homepage": "https://www.smallrun.app",
+  "repository": "https://github.com/smallrun-app/grok-plugin",
+  "license": "MIT",
+  "keywords": ["deploy", "hosting", "web apps", "internal tools", "mcp"],
+  "logo": "assets/logo.png"
+}
